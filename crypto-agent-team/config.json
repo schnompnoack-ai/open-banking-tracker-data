@@ -1,0 +1,32 @@
+{
+  "mode": "paper",
+  "quoteCurrency": "USD",
+  "budgetPerRunUsd": 10,
+  "maxDailySpendUsd": 20,
+  "maxMonthlySpendUsd": 300,
+  "portfolio": [
+    { "asset": "BTC", "instrument": "BTC_USD", "targetWeight": 0.6 },
+    { "asset": "ETH", "instrument": "ETH_USD", "targetWeight": 0.4 }
+  ],
+  "analysis": {
+    "candleInterval": "1D",
+    "candleCount": 120,
+    "rsiPeriod": 14,
+    "smaFast": 20,
+    "smaSlow": 50
+  },
+  "risk": {
+    "pauseIfDrawdownFromHighPct": 60,
+    "maxSpreadPct": 0.5,
+    "minMultiplier": 0.5,
+    "maxMultiplier": 1.5
+  },
+  "withdrawal": {
+    "enabled": false,
+    "asset": "BTC",
+    "minAmount": 0.0005,
+    "maxAmountPerRun": 0.002,
+    "network": "BTC"
+  },
+  "assumedStakingApyPct": { "BTC": 0, "ETH": 3 }
+}
