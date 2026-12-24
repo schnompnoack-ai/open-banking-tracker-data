@@ -1,0 +1,6 @@
+{
+  "name": "crypto-agent-team",
+  "private": true,
+  "type": "module",
+  "scripts": { "run": "node src/orchestrator.js" }
+}
